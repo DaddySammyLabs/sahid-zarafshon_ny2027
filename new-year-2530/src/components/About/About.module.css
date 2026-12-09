@@ -1,0 +1,298 @@
+.about {
+  position: relative;
+  padding: 120px 24px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(255, 255, 255, 0.95),
+      transparent 35%
+    ),
+    linear-gradient(180deg, #eaf8ff 0%, #d8f1ff 100%);
+}
+
+.container {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 85px;
+}
+
+/* IMAGE */
+
+.imageSide {
+  position: relative;
+  padding: 15px 25px 35px 0;
+}
+
+.imageFrame {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+  border-radius: 180px 180px 25px 25px;
+  border: 7px solid #fff;
+  box-shadow: 0 20px 55px rgba(37, 74, 112, 0.16);
+}
+
+.imageFrame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s ease;
+}
+
+.imageFrame:hover img {
+  transform: scale(1.05);
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(24, 61, 93, 0.6));
+}
+
+.imageCaption {
+  position: absolute;
+  bottom: 28px;
+  left: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.imageCaption svg {
+  color: #ffe4a8;
+}
+
+.floatingBadge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+
+  width: 115px;
+  height: 135px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  border: 5px solid #fff;
+  border-radius: 60px 60px 25px 25px;
+
+  background: linear-gradient(145deg, #d8f3ff, #a9e1fa);
+
+  color: #254a70;
+  box-shadow: 0 10px 30px rgba(37, 74, 112, 0.15);
+}
+
+.floatingBadge svg {
+  color: #368fbd;
+}
+
+.floatingBadge span {
+  font-size: 12px;
+}
+
+.floatingBadge strong {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  color: #c6283d;
+}
+
+.star {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 35px;
+  height: 35px;
+  color: #e9b957;
+  fill: #ffe6a6;
+  animation: starFloat 4s ease-in-out infinite;
+}
+
+@keyframes starFloat {
+  50% {
+    transform: translateY(-12px) rotate(15deg);
+  }
+}
+
+/* TEXT */
+
+.textSide {
+  position: relative;
+  padding: 20px 0;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #bd913f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.eyebrow span {
+  width: 25px;
+  height: 1px;
+  background: #e9b957;
+}
+
+.decorativeSnow {
+  margin-top: 32px;
+  margin-bottom: 15px;
+
+  font-size: 35px;
+  color: #73c5eb;
+  text-shadow: 0 0 15px rgba(115, 197, 235, 0.5);
+}
+
+.title {
+  max-width: 520px;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 4vw, 58px);
+  line-height: 1.2;
+  font-weight: 600;
+  color: #254a70;
+}
+
+.goldDivider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 28px 0;
+  color: #e9b957;
+}
+
+.goldDivider span {
+  width: 55px;
+  height: 1px;
+  background: linear-gradient(90deg, #e9b957, transparent);
+}
+
+.goldDivider span:last-child {
+  transform: rotate(180deg);
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #355d7d;
+  font-weight: 600;
+}
+
+.additionalText {
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 2;
+  color: #718ba2;
+}
+
+.bottomDecoration {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 38px;
+
+  color: #bd913f;
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.bottomDecoration svg {
+  color: #78c8e9;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .about {
+    padding: 90px 25px;
+  }
+
+  .container {
+    gap: 45px;
+  }
+
+  .imageFrame {
+    height: 460px;
+  }
+
+  .title {
+    font-size: 42px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .about {
+    padding: 75px 20px 100px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .imageSide {
+    padding: 0 15px 25px 0;
+  }
+
+  .imageFrame {
+    height: 430px;
+    border-radius: 140px 140px 22px 22px;
+  }
+
+  .floatingBadge {
+    width: 95px;
+    height: 115px;
+    right: -3px;
+  }
+
+  .textSide {
+    padding: 0;
+  }
+
+  .title {
+    font-size: 39px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .additionalText {
+    font-size: 13px;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+}
+
+@media (max-width: 380px) {
+  .imageFrame {
+    height: 350px;
+  }
+
+  .title {
+    font-size: 34px;
+  }
+}

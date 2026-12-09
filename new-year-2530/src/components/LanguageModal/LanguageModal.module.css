@@ -1,0 +1,152 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(25, 61, 91, 0.48);
+  backdrop-filter: blur(9px);
+}
+
+.modal {
+  width: 100%;
+  max-width: 410px;
+  position: relative;
+  padding: 38px 30px 25px;
+  border-radius: 28px;
+  background: linear-gradient(160deg, #ffffff, #eaf8ff);
+  border: 1px solid rgba(233, 185, 87, 0.6);
+  box-shadow: 0 25px 80px rgba(37, 74, 112, 0.25);
+  text-align: center;
+}
+
+.close {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #64829d;
+  background: #e4f4fc;
+  transition: 0.3s;
+}
+
+.close:hover {
+  background: #cfeafa;
+  color: #254a70;
+  transform: rotate(90deg);
+}
+
+.icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #dff3ff;
+  color: #368bb8;
+}
+
+.eyebrow {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #d1a342;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 30px;
+  color: #254a70;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #91a7b9;
+  margin-top: 7px;
+  margin-bottom: 25px;
+}
+
+.languages {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.language {
+  width: 100%;
+  min-height: 69px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 15px;
+  text-align: left;
+  border: 1px solid #e0edf5;
+  border-radius: 15px;
+  background: #fff;
+  color: #254a70;
+  transition: 0.25s;
+}
+
+.language:hover {
+  border-color: #9edcf5;
+  transform: translateX(3px);
+}
+
+.language.active {
+  background: #e8f7ff;
+  border: 1px solid #85cce9;
+  box-shadow: 0 3px 12px rgba(72, 158, 198, 0.1);
+}
+
+.flag {
+  font-size: 27px;
+}
+
+.languageInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.languageInfo strong {
+  font-size: 14px;
+}
+
+.languageInfo small {
+  color: #94a8b8;
+  font-size: 10px;
+}
+
+.check {
+  color: #3a9bc7;
+}
+
+.footer {
+  margin-top: 24px;
+  color: #d2ad60;
+  font-family: var(--font-heading);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 480px) {
+  .modal {
+    padding: 35px 20px 22px;
+    border-radius: 23px;
+  }
+
+  .title {
+    font-size: 27px;
+  }
+}

@@ -1,0 +1,144 @@
+.navigation {
+  position: fixed;
+  z-index: 200;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+  padding: 0 16px;
+  pointer-events: none;
+}
+
+.inner {
+  width: 100%;
+  max-width: 590px;
+
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  gap: 3px;
+
+  padding: 9px;
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(233, 185, 87, 0.5);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 12px 40px rgba(37, 74, 112, 0.15),
+    0 2px 8px rgba(37, 74, 112, 0.05);
+
+  pointer-events: auto;
+}
+
+.navItem {
+  position: relative;
+  min-width: 0;
+  min-height: 65px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  border: none;
+  background: transparent;
+  border-radius: 18px;
+
+  color: #7691a8;
+  transition: color 0.3s;
+}
+
+.navItem:hover {
+  color: #c6283d;
+}
+
+.iconWrapper {
+  position: relative;
+  width: 40px;
+  height: 35px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon {
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s;
+}
+
+.activeBackground {
+  position: absolute;
+  inset: 0;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #dff4ff, #c4eaff);
+  border: 1px solid #a9e1fa;
+}
+
+.active {
+  color: #c6283d;
+}
+
+.active .icon {
+  transform: translateY(-1px);
+}
+
+.label {
+  position: relative;
+  z-index: 2;
+  font-size: 9px;
+  font-weight: 600;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+@media (max-width: 480px) {
+  .navigation {
+    bottom: max(10px, env(safe-area-inset-bottom));
+    padding: 0 10px;
+  }
+
+  .inner {
+    padding: 6px;
+    border-radius: 20px;
+  }
+
+  .navItem {
+    min-height: 58px;
+    gap: 4px;
+  }
+
+  .iconWrapper {
+    width: 36px;
+    height: 31px;
+  }
+
+  .icon {
+    width: 19px;
+    height: 19px;
+  }
+
+  .label {
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .navigation {
+    padding: 0 6px;
+  }
+
+  .label {
+    font-size: 7px;
+  }
+}

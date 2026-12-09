@@ -1,0 +1,45 @@
+.langButton {
+  position: fixed;
+  top: 22px;
+  right: 24px;
+  z-index: 150;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 11px 16px;
+  border-radius: 50px;
+
+  color: #254a70;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(233, 185, 87, 0.65);
+
+  box-shadow: 0 5px 20px rgba(37, 74, 112, 0.12);
+  backdrop-filter: blur(10px);
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+}
+
+.langButton svg:first-child {
+  color: #398bb8;
+}
+
+.langButton:hover {
+  background: #fff;
+  border-color: #e9b957;
+}
+
+@media (max-width: 480px) {
+  .langButton {
+    top: 15px;
+    right: 15px;
+    padding: 9px 12px;
+    gap: 6px;
+    font-size: 10px;
+  }
+}
