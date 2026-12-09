@@ -4,7 +4,7 @@ import {
   Sparkles,
   Phone,
   MapPin,
-  Instagram,
+  Camera,
   ArrowUp,
   Heart,
 } from "lucide-react";
@@ -74,7 +74,7 @@ function Footer({ t }) {
               rel="noopener noreferrer"
               aria-label="Instagram"
             >
-              <Instagram size={20} />
+              <Camera size={20} />
             </a>
           </div>
 

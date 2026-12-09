@@ -25,16 +25,24 @@ function Home() {
       <Langs lang={lang} changeLanguage={changeLanguage} />
 
       <Hero t={t} />
-
       <About t={t} />
-
-      <Navigation activeSection={activeSection} navigateTo={navigateTo} t={t} />
+      {/* <Navigation activeSection={activeSection} navigateTo={navigateTo} t={t} />
       <Program t={t} />
       <Gallery t={t} />
       <VideoSection t={t} />
       <Location t={t} />
       <Booking t={t} />
+      <Footer t={t} /> */}
+
+      <Program t={t} />
+      <Gallery t={t} />
+      <VideoSection t={t} />
+      <Location t={t} />
+      <Booking t={t} />
+
       <Footer t={t} />
+
+      <Navigation activeSection={activeSection} navigateTo={navigateTo} t={t} />
     </main>
   );
 }
